@@ -43,7 +43,6 @@ Include = /etc/pacman.d/string
 **Replace Default mirror**
 Commenting [core] and [extra], see example bellow
 
-add config bellow before `[core]` at pacman.conf
 ```
 
 #[core]
