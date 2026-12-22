@@ -88,6 +88,19 @@ vim /usr/local/bin/packer
 ```
 #!/usr/bin/env bash
 /usr/bin/pacman "$@" 2> >(grep -vE "failed retrieving file .* from ikaria\.radova\.org" >&2)
+
+sudo() {
+  if [ "$1" = "pacman" ]; then
+    shift
+    command sudo pacman "$@" 2> >(grep -vE "failed retrieving file .* from ikaria\.radova\.org" >&2)
+    local ret=$?
+    wait
+    return $ret
+  else
+    command sudo "$@"
+  fi
+}
+
 ```
 
 ```
