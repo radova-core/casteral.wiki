@@ -80,6 +80,20 @@ Server = https://mirror.rackspace.com/archlinux/extra/os/$arch
 Server = https://archlinux.mailtunnel.eu/extra/os/$arch
 ```
 
+## register packer
+```
+vim /usr/local/bin/packer
+```
+
+```
+#!/usr/bin/env bash
+/usr/bin/pacman "$@" 2> >(grep -vE "failed retrieving file .* from ikaria\.radova\.org" >&2)
+```
+
+```
+sudo chmod +x /usr/local/bin/packer
+```
+
 ## Verification
 
 **Update Database**
