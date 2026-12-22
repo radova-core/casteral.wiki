@@ -90,8 +90,14 @@ sudo pacman -Syy
 sudo pacman -Sl ikaria
 ```
 
-**testing install package**
+**Testing install ikaria package**
 
 ```sheel
 sudo pacman -Syu aide
+```
+
+**Testing install upstream package**
+
+```sheel
+sudo pacman -Syu amberol
 ```
