@@ -33,10 +33,12 @@ Server = https://ikaria.radova.org/ikaria
 
 [bamboo]
 SigLevel = Required DatabaseOptional
+Server = https://ikaria.radova.org/ikaria
 Include = /etc/pacman.d/bamboo
 
 [string]
 SigLevel = Required DatabaseOptional
+Server = https://ikaria.radova.org/ikaria
 Include = /etc/pacman.d/string
 ```
 
