@@ -1,1 +1,1 @@
-[repository-migration](https://github.com/radova-core/casteral/wiki/repository-testing)
+[repository-migration](https://github.com/radova-core/casteral/wiki/repository-migration)
