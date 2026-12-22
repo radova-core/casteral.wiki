@@ -46,7 +46,7 @@ add config bellow before `[core]` at pacman.conf
 ```
 
 #[core]
-Include = /etc/pacman.d/mirrorlist
+#Include = /etc/pacman.d/mirrorlist
 
 #[extra-testing]
 #Include = /etc/pacman.d/mirrorlist
