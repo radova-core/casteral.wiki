@@ -34,12 +34,12 @@ Server = https://ikaria.radova.org/ikaria
 [bamboo]
 SigLevel = Required DatabaseOptional
 Server = https://ikaria.radova.org/ikaria
-Include = /etc/pacman.d/bamboo
+Include = /etc/packer.d/bamboo
 
 [string]
 SigLevel = Required DatabaseOptional
 Server = https://ikaria.radova.org/ikaria
-Include = /etc/pacman.d/string
+Include = /etc/packer.d/string
 ```
 
 **Replace Default mirror**  
@@ -62,7 +62,7 @@ Commenting [core] and [extra], see example bellow
 
 **register bamboo**
 ```
-vim /etc/pacman.d/bamboo
+vim /etc/packer.d/bamboo
 ```
 ```
 Server = https://geo.mirror.pkgbuild.com/core/os/$arch
@@ -72,7 +72,7 @@ Server = https://archlinux.mailtunnel.eu/core/os/$arch
 
 **register string**
 ```
-vim /etc/pacman.d/string
+vim /etc/packer.d/string
 ```
 ```
 Server = https://geo.mirror.pkgbuild.com/extra/os/$arch
