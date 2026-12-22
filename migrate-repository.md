@@ -40,7 +40,8 @@ SigLevel = Required DatabaseOptional
 Include = /etc/pacman.d/string
 ```
 
-**Replace Default mirror**
+**Replace Default mirror**  
+
 Commenting [core] and [extra], see example bellow
 
 ```
