@@ -31,15 +31,15 @@ add config bellow before `[core]` at pacman.conf
 SigLevel = Required DatabaseNever
 Server = https://ikaria.radova.org/ikaria
 
-[bamboo]
+[basher]
 SigLevel = Required DatabaseOptional
 Server = https://ikaria.radova.org/ikaria
-Include = /etc/packer.d/bamboo
+Include = /etc/packer.d/basher
 
-[string]
+[nelish]
 SigLevel = Required DatabaseOptional
 Server = https://ikaria.radova.org/ikaria
-Include = /etc/packer.d/string
+Include = /etc/packer.d/nelish
 ```
 
 **Replace Default mirror**  
@@ -60,9 +60,9 @@ Commenting [core] and [extra], see example bellow
 
 ## register mirror
 
-**register bamboo**
+**register basher**
 ```
-vim /etc/packer.d/bamboo
+vim /etc/packer.d/basher
 ```
 ```
 Server = https://geo.mirror.pkgbuild.com/core/os/$arch
@@ -70,9 +70,9 @@ Server = https://mirror.rackspace.com/archlinux/core/os/$arch
 Server = https://archlinux.mailtunnel.eu/core/os/$arch
 ```
 
-**register string**
+**register nelish
 ```
-vim /etc/packer.d/string
+vim /etc/packer.d/nelish
 ```
 ```
 Server = https://geo.mirror.pkgbuild.com/extra/os/$arch
