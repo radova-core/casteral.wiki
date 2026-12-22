@@ -63,10 +63,10 @@ Commenting [core] and [extra], see example bellow
 vim /etc/packer.d/basher
 ```
 ```
+Server = https://ikaria.radova.org/ikaria
 Server = https://geo.mirror.pkgbuild.com/core/os/$arch
 Server = https://mirror.rackspace.com/archlinux/core/os/$arch
 Server = https://archlinux.mailtunnel.eu/core/os/$arch
-Server = https://ikaria.radova.org/ikaria
 ```
 
 **register nelish
@@ -74,10 +74,10 @@ Server = https://ikaria.radova.org/ikaria
 vim /etc/packer.d/nelish
 ```
 ```
+Server = https://ikaria.radova.org/ikaria
 Server = https://geo.mirror.pkgbuild.com/extra/os/$arch
 Server = https://mirror.rackspace.com/archlinux/extra/os/$arch
 Server = https://archlinux.mailtunnel.eu/extra/os/$arch
-Server = https://ikaria.radova.org/ikaria
 ```
 
 ## Verification
