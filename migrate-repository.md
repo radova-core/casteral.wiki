@@ -22,7 +22,7 @@ sudo pacman-key --lsign-key B8156841F6AA42A7
 vim /etc/pacman.conf
 ```
 
-**register Ikaria repository**  
+**Register Ikaria repository**  
 
 add config bellow before `[core]` at pacman.conf
 
