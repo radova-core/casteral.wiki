@@ -1,1 +1,1 @@
-[gpg key error](url)
+[repository-testing](https://github.com/radova-core/casteral/wiki/repository-testing)
